@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi Mahasiswa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Registrasi Mahasiswa</h1>
+        <p class="subtitle">Silakan isi formulir registrasi berikut.</p>
+
+        <form id="formRegistrasi">
+            <label for="nama">Nama Mahasiswa</label>
+            <input type="text" id="nama" list="daftarNama"
+                   placeholder="Masukkan nama mahasiswa" required>
+            <datalist id="daftarNama">
+                <option value="Daffa Arya Satyatma">
+                <option value="Ahmad Fauzi">
+                <option value="Budi Santoso">
+                <option value="Citra Lestari">
+                <option value="Dina Amelia">
+            </datalist>
+
+            <label for="nim">NIM</label>
+            <input type="text" id="nim"
+                   placeholder="Masukkan NIM" required>
+
+            <label for="mataKuliah">Mata Kuliah</label>
+            <select id="mataKuliah" required>
+                <option value="">Pilih Mata Kuliah</option>
+                <option value="Pemrograman Web">Pemrograman Web</option>
+                <option value="Struktur Data">Struktur Data</option>
+                <option value="Jaringan Komputer">Jaringan Komputer</option>
+                <option value="Kecerdasan Artifisial">Kecerdasan Artifisial</option>
+            </select>
+
+            <label for="dosen">Dosen</label>
+            <input type="text" id="dosen" list="daftarDosen"
+                   placeholder="Masukkan nama dosen" required>
+            <datalist id="daftarDosen">
+                <option value="Fajar Baskoro">
+                <option value="Budi Raharjo">
+                <option value="Agus Setiawan">
+                <option value="Dewi Anggraini">
+            </datalist>
+
+            <button type="submit">Daftar</button>
+            <button type="reset" class="secondary">Reset</button>
+        </form>
+
+        <div id="hasilRegistrasi" class="hasil"></div>
+
+        <nav class="navigation">
+            <a href="kodepos.html">Pencarian Kode Pos</a>
+            <a href="latihan-js.html">Latihan JavaScript</a>
+        </nav>
+    </div>
+
+    <script src="js/registrasi.js"></script>
+</body>
+</html>
