@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pencarian Kode Pos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Pencarian Kode Pos Indonesia</h1>
+        <p class="subtitle">Pilih wilayah untuk mencari informasi kode pos.</p>
+
+        <form id="formKodepos">
+            <label for="provinsi">Provinsi</label>
+            <select id="provinsi" required>
+                <option value="">Memuat provinsi...</option>
+            </select>
+
+            <label for="kabupaten">Kabupaten / Kota</label>
+            <select id="kabupaten" required disabled>
+                <option value="">Pilih Kabupaten / Kota</option>
+            </select>
+
+            <label for="kecamatan">Kecamatan</label>
+            <select id="kecamatan" required disabled>
+                <option value="">Pilih Kecamatan</option>
+            </select>
+
+            <button type="submit">Cari Kode Pos</button>
+        </form>
+
+        <div id="hasilKodepos" class="hasil"></div>
+        <p id="statusKodepos" class="status"></p>
+
+        <nav class="navigation">
+            <a href="index.html">Registrasi Mahasiswa</a>
+            <a href="latihan-js.html">Latihan JavaScript</a>
+        </nav>
+    </div>
+
+    <script src="js/kodepos.js"></script>
+</body>
+</html>
